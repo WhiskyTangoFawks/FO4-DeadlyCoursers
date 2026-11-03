@@ -1,0 +1,16 @@
+{
+  "ModKey": "DeadlyCoursers.esp",
+  "GameRelease": "Fallout4",
+  "ModHeader": {
+    "Flags": [
+      "Small"
+    ],
+    "Stats": {
+      "Version": 0.95,
+      "NextFormID": 2077
+    },
+    "Author": "Default",
+    "Description": "Adds new abilities to Coursers",
+    "INTV": "0x01000000"
+  }
+}

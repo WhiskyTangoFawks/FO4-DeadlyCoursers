@@ -1,0 +1,21 @@
+{
+  "FormKey": "00080E:DeadlyCoursers.esp",
+  "VersionControl": 8910,
+  "EditorID": "CourserCrusher_MainSpellTS",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Courser Abilities"
+  },
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Type": "Ability",
+  "Effects": [
+    {
+      "BaseEffect": "00080D:DeadlyCoursers.esp",
+      "Data": {}
+    }
+  ]
+}

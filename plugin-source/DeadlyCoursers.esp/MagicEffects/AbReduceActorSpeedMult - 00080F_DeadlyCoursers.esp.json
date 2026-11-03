@@ -1,0 +1,26 @@
+{
+  "FormKey": "00080F:DeadlyCoursers.esp",
+  "VersionControl": 8910,
+  "EditorID": "AbReduceActorSpeedMult",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Reduce Actor Speed Mult"
+  },
+  "Flags": [
+    "Recover",
+    "Detrimental",
+    "NoDuration",
+    "NoArea"
+  ],
+  "Archetype": {
+    "MutagenObjectType": "MagicEffectArchetype",
+    "ActorValue": "0002DA:Fallout4.esm"
+  },
+  "DualCastScale": 1.0,
+  "CastingSoundLevel": "Normal",
+  "Sounds": [],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  }
+}

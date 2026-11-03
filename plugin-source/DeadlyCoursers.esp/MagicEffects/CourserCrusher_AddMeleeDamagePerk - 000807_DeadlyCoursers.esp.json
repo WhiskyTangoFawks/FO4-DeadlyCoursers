@@ -1,0 +1,21 @@
+{
+  "FormKey": "000807:DeadlyCoursers.esp",
+  "VersionControl": 8910,
+  "EditorID": "CourserCrusher_AddMeleeDamagePerk",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Add Damage Perk"
+  },
+  "Archetype": {
+    "MutagenObjectType": "MagicEffectArchetype",
+    "Type": "36"
+  },
+  "DualCastScale": 1.0,
+  "PerkToApply": "000808:DeadlyCoursers.esp",
+  "CastingSoundLevel": "Normal",
+  "Sounds": [],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  }
+}

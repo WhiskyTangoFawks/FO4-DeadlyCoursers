@@ -1,0 +1,46 @@
+{
+  "FormKey": "000808:DeadlyCoursers.esp",
+  "MajorRecordFlagsRaw": 4,
+  "VersionControl": 8910,
+  "EditorID": "CourserCrusher_Basher",
+  "Fallout4MajorRecordFlags": [
+    "NotPlayable"
+  ],
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Basher"
+  },
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "NumRanks": 1,
+  "Effects": [
+    {
+      "MutagenObjectType": "PerkEntryPointModifyValue",
+      "PerkEntryID": 0,
+      "EntryPoint": "ModBashingDamage",
+      "PerkConditionTabCount": 2,
+      "Modification": "Multiply",
+      "Value": 100.0
+    },
+    {
+      "MutagenObjectType": "PerkEntryPointSelectSpell",
+      "PerkEntryID": 2,
+      "EntryPoint": "ApplyBashingSpell",
+      "PerkConditionTabCount": 2,
+      "Spell": "00080A:DeadlyCoursers.esp"
+    },
+    {
+      "MutagenObjectType": "PerkEntryPointModifyValue",
+      "PerkEntryID": 1,
+      "EntryPoint": "ModBashCriticalChance",
+      "PerkConditionTabCount": 2,
+      "Modification": "Add",
+      "Value": 100.0
+    }
+  ],
+  "MajorFlags": [
+    "NonPlayable"
+  ]
+}

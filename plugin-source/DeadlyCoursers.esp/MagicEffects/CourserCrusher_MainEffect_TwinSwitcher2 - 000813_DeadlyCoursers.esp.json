@@ -1,0 +1,64 @@
+{
+  "FormKey": "000813:DeadlyCoursers.esp",
+  "VersionControl": 8913,
+  "EditorID": "CourserCrusher_MainEffect_TwinSwitcher2",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "CourserCrusherMainEffectScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "shieldSpell",
+            "Object": "000806:DeadlyCoursers.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "synthsplosionIn",
+            "Object": "15FF5E:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "isSecondaryTwin",
+            "Data": true
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "synthsplosionOut",
+            "Object": "165597:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "twinSwitcher",
+            "Object": "10FA76:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "shieldSpell2",
+            "Object": "00081C:DeadlyCoursers.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "isTwins",
+            "Data": true
+          }
+        ]
+      }
+    ]
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Courser Abilities"
+  },
+  "Archetype": {
+    "MutagenObjectType": "MagicEffectArchetype",
+    "Type": "Script"
+  },
+  "DualCastScale": 1.0,
+  "CastingSoundLevel": "Normal",
+  "Sounds": [],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  }
+}

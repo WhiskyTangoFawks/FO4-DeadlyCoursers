@@ -1,0 +1,48 @@
+{
+  "FormKey": "000809:DeadlyCoursers.esp",
+  "VersionControl": 8910,
+  "EditorID": "CourserCrusher_BashingPushActoEffect",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "PushActorAwayScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptFloatProperty",
+            "Name": "Magnitude",
+            "Data": 20.0
+          }
+        ]
+      }
+    ]
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Courser Bash"
+  },
+  "Flags": [
+    "Hostile",
+    "NoArea",
+    "FXPersist",
+    "PowerAffectsMagnitude",
+    "NoDeathDispel"
+  ],
+  "Archetype": {
+    "MutagenObjectType": "MagicEffectArchetype",
+    "ActorValue": "0002D4:Fallout4.esm"
+  },
+  "CastType": "FireAndForget",
+  "TargetType": "Touch",
+  "DualCastScale": 1.0,
+  "CastingSoundLevel": "Silent",
+  "Sounds": [
+    {
+      "Type": "OnHit",
+      "Sound": "24995D:Fallout4.esm"
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  }
+}

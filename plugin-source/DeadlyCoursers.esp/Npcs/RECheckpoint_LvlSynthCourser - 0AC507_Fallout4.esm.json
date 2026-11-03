@@ -1,0 +1,112 @@
+{
+  "FormKey": "0AC507:Fallout4.esm",
+  "IsCompressed": true,
+  "MajorRecordFlagsRaw": 262144,
+  "VersionControl": 8910,
+  "EditorID": "RECheckpoint_LvlSynthCourser",
+  "Version2": 7,
+  "Fallout4MajorRecordFlags": [
+    "Compressed"
+  ],
+  "Level": {
+    "MutagenObjectType": "NpcLevel",
+    "Level": 1
+  },
+  "DispositionBase": 35,
+  "UseTemplateActors": "6303",
+  "Unknown": 27491,
+  "DefaultTemplate": "1628EF:Fallout4.esm",
+  "TemplateActors": {
+    "TraitTemplate": "1628EF:Fallout4.esm",
+    "StatsTemplate": "1628EF:Fallout4.esm",
+    "FactionsTemplate": "1628EF:Fallout4.esm",
+    "SpellListTemplate": "1628EF:Fallout4.esm",
+    "AiDataTemplate": "1628EF:Fallout4.esm",
+    "BaseDataTemplate": "1628EF:Fallout4.esm",
+    "AttackDataTemplate": "1628EF:Fallout4.esm",
+    "KeywordsTemplate": "1628EF:Fallout4.esm"
+  },
+  "Race": "2261A4:Fallout4.esm",
+  "CombatOverridePackageList": "0AC517:Fallout4.esm",
+  "Properties": [
+    {
+      "ActorValue": "0002C2:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C3:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C6:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C7:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002C8:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D4:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002D5:Fallout4.esm"
+    },
+    {
+      "ActorValue": "0002DA:Fallout4.esm",
+      "Value": 100.0
+    }
+  ],
+  "Items": [
+    {
+      "Item": {
+        "Item": "023736:Fallout4.esm",
+        "Count": 2
+      }
+    },
+    {
+      "Item": {
+        "Item": "04F4A6:Fallout4.esm",
+        "Count": 2
+      }
+    },
+    {
+      "Item": {
+        "Item": "1A777C:Fallout4.esm",
+        "Count": 1
+      }
+    }
+  ],
+  "Confidence": "Average",
+  "EnergyLevel": 50,
+  "Responsibility": "NoCrime",
+  "NoSlowApproach": true,
+  "Packages": [
+    "0AC50C:Fallout4.esm",
+    "0AC4FA:Fallout4.esm",
+    "0AC50E:Fallout4.esm"
+  ],
+  "Class": "20F487:Fallout4.esm",
+  "CalculatedHealth": 180,
+  "GearedUpWeapons": 1,
+  "NAM5": "0xFF00",
+  "HeightMin": 1.0,
+  "NAM7": 0.0,
+  "HeightMax": 1.0,
+  "Weight": {
+    "Thin": 0.33333334,
+    "Muscular": 0.33333334,
+    "Fat": 0.33333334
+  },
+  "SoundLevel": "Normal",
+  "DefaultOutfit": "12AFB1:Fallout4.esm",
+  "DefaultPackageList": "022B33:Fallout4.esm",
+  "TextureLighting": "#00000000",
+  "MajorFlags": [
+    "0x40000"
+  ]
+}

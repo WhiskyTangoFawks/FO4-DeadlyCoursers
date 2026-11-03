@@ -1,0 +1,63 @@
+{
+  "FormKey": "000812:DeadlyCoursers.esp",
+  "VersionControl": 8913,
+  "EditorID": "CourserCrusher_ShieldEffectTwin",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "CourserCrusherShieldEffectScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptIntProperty",
+            "Name": "timerTime",
+            "Data": 999999
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "thisSpell",
+            "Object": "00081C:DeadlyCoursers.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "CROSSweap_VenomGun",
+            "Object": "1633CC:Fallout4.esm"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "Baton",
+            "Object": "08C14D:Fallout4.esm"
+          }
+        ]
+      }
+    ]
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Courser Abilities"
+  },
+  "HitShader": "000810:DeadlyCoursers.esp",
+  "EnchantShader": "000810:DeadlyCoursers.esp",
+  "Archetype": {
+    "MutagenObjectType": "MagicEffectArchetype",
+    "Type": "Script"
+  },
+  "DualCastScale": 1.0,
+  "CastingSoundLevel": "Normal",
+  "Sounds": [
+    {
+      "Sound": "1B8DC2:Fallout4.esm"
+    },
+    {
+      "Type": "Release",
+      "Sound": "1BABCB:Fallout4.esm"
+    },
+    {
+      "Type": "OnHit",
+      "Sound": "1B8DC2:Fallout4.esm"
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  }
+}

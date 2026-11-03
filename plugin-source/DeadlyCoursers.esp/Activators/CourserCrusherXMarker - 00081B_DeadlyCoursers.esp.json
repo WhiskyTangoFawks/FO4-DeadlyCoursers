@@ -1,0 +1,15 @@
+{
+  "FormKey": "00081B:DeadlyCoursers.esp",
+  "VersionControl": 8913,
+  "EditorID": "CourserCrusherXMarker",
+  "ObjectBounds": {
+    "First": "-18, -20, 0",
+    "Second": "18, 18, 16"
+  },
+  "Model": {
+    "File": "MarkerX.nif",
+    "Data": "0x0400000000000000000000000000000000000000"
+  },
+  "MarkerColor": "#00CC4C33",
+  "Flags": []
+}

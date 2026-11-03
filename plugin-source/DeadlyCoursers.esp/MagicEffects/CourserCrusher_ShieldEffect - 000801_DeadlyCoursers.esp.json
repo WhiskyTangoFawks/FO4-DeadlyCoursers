@@ -1,0 +1,48 @@
+{
+  "FormKey": "000801:DeadlyCoursers.esp",
+  "VersionControl": 8910,
+  "EditorID": "CourserCrusher_ShieldEffect",
+  "VirtualMachineAdapter": {
+    "Scripts": [
+      {
+        "Name": "CourserCrusherShieldEffectScript",
+        "Properties": [
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "thisSpell",
+            "Object": "000806:DeadlyCoursers.esp"
+          }
+        ]
+      }
+    ]
+  },
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Courser Abilities"
+  },
+  "HitShader": "000810:DeadlyCoursers.esp",
+  "EnchantShader": "000810:DeadlyCoursers.esp",
+  "Archetype": {
+    "MutagenObjectType": "MagicEffectArchetype",
+    "Type": "Script"
+  },
+  "DualCastScale": 1.0,
+  "CastingSoundLevel": "Normal",
+  "Sounds": [
+    {
+      "Type": "Release",
+      "Sound": "1BABCB:Fallout4.esm"
+    },
+    {
+      "Sound": "1B8DC2:Fallout4.esm"
+    },
+    {
+      "Type": "OnHit",
+      "Sound": "1B8DC2:Fallout4.esm"
+    }
+  ],
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  }
+}

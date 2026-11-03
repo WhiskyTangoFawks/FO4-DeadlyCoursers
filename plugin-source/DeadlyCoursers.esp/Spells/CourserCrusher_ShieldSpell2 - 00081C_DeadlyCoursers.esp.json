@@ -1,0 +1,37 @@
+{
+  "FormKey": "00081C:DeadlyCoursers.esp",
+  "VersionControl": 8913,
+  "EditorID": "CourserCrusher_ShieldSpell2",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Courser Overcharge Mode"
+  },
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "Type": "Ability",
+  "Effects": [
+    {
+      "BaseEffect": "000812:DeadlyCoursers.esp",
+      "Data": {}
+    },
+    {
+      "BaseEffect": "000807:DeadlyCoursers.esp",
+      "Data": {}
+    },
+    {
+      "BaseEffect": "04A0AC:Fallout4.esm",
+      "Data": {
+        "Magnitude": 10000.0
+      }
+    },
+    {
+      "BaseEffect": "00080F:DeadlyCoursers.esp",
+      "Data": {
+        "Magnitude": 75.0
+      }
+    }
+  ]
+}

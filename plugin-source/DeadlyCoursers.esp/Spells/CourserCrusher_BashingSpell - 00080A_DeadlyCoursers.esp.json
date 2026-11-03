@@ -1,0 +1,24 @@
+{
+  "FormKey": "00080A:DeadlyCoursers.esp",
+  "VersionControl": 8910,
+  "EditorID": "CourserCrusher_BashingSpell",
+  "Name": {
+    "TargetLanguage": "English",
+    "Value": "Courser Bash"
+  },
+  "EquipmentType": "013F44:Fallout4.esm",
+  "Description": {
+    "TargetLanguage": "English",
+    "Value": ""
+  },
+  "CastType": "FireAndForget",
+  "TargetType": "Touch",
+  "Effects": [
+    {
+      "BaseEffect": "000809:DeadlyCoursers.esp",
+      "Data": {
+        "Magnitude": 5.0
+      }
+    }
+  ]
+}
