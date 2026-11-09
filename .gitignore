@@ -5,7 +5,5 @@
 !/plugin-source/
 !/plugin-source/**
 !/Deadly\ Coursers.manifest.json
-/SCRIPTS/CourserCrusherMainEffectScript.pex
-/SCRIPTS/CourserCrusherMainEffectScript.psc
-/SCRIPTS/CourserCrusherShieldEffectScript.pex
-/SCRIPTS/CourserCrusherShieldEffectScript.psc
+!/SCRIPTS/
+!/SCRIPTS/**
