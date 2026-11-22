@@ -7783,11 +7783,26 @@
       "CombinedMesh": 370094
     }
   ],
-  "Timestamp": 9076,
-  "UnknownGroupData": 1,
-  "PersistentTimestamp": 9076,
-  "PersistentUnknownGroupData": 1,
   "Persistent": [
+    {
+      "MutagenObjectType": "PlacedNpc",
+      "FormKey": "000816:DeadlyCoursers.esp",
+      "MajorRecordFlagsRaw": 1024,
+      "VersionControl": 9076,
+      "Fallout4MajorRecordFlags": [
+        "0x400"
+      ],
+      "Base": "000815:DeadlyCoursers.esp",
+      "LevelModifier": "Easy",
+      "EnableParent": {
+        "Reference": "0D311F:Fallout4.esm",
+        "Unknown": "0x000000"
+      },
+      "Position": "3664, -176, 808",
+      "MajorFlags": [
+        "Persistent"
+      ]
+    },
     {
       "MutagenObjectType": "PlacedNpc",
       "FormKey": "10FA76:Fallout4.esm",
@@ -7809,26 +7824,7 @@
         "Unknown": "0x000000"
       },
       "Position": "3603.8962, -95.159454, 800.65875",
-      "Rotation": "-0, 0, 0.15044737",
-      "MajorFlags": [
-        "Persistent"
-      ]
-    },
-    {
-      "MutagenObjectType": "PlacedNpc",
-      "FormKey": "000816:DeadlyCoursers.esp",
-      "MajorRecordFlagsRaw": 1024,
-      "VersionControl": 9076,
-      "Fallout4MajorRecordFlags": [
-        "0x400"
-      ],
-      "Base": "000815:DeadlyCoursers.esp",
-      "LevelModifier": "Easy",
-      "EnableParent": {
-        "Reference": "0D311F:Fallout4.esm",
-        "Unknown": "0x000000"
-      },
-      "Position": "3664, -176, 808",
+      "Rotation": "0, 0, 0.15044737",
       "MajorFlags": [
         "Persistent"
       ]

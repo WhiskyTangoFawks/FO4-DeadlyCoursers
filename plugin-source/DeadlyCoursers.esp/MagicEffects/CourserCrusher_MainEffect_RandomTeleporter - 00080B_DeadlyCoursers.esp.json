@@ -8,8 +8,18 @@
         "Name": "CourserCrusherMainEffectScript",
         "Properties": [
           {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "isRandomTeleporter",
+            "Data": true
+          },
+          {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "shieldSpell",
+            "Object": "000806:DeadlyCoursers.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "shieldSpell2",
             "Object": "000806:DeadlyCoursers.esp"
           },
           {
@@ -43,16 +53,6 @@
                 "Object": "000817:DeadlyCoursers.esp"
               }
             ]
-          },
-          {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "isRandomTeleporter",
-            "Data": true
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "shieldSpell2",
-            "Object": "000806:DeadlyCoursers.esp"
           }
         ]
       }

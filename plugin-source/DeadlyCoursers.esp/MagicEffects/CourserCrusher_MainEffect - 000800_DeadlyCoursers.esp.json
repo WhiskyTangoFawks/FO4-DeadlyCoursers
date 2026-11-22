@@ -8,8 +8,25 @@
         "Name": "CourserCrusherMainEffectScript",
         "Properties": [
           {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "isRandomTeleporter"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "isSecondaryTwin"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "isTwins"
+          },
+          {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "shieldSpell",
+            "Object": "000806:DeadlyCoursers.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "shieldSpell2",
             "Object": "000806:DeadlyCoursers.esp"
           },
           {
@@ -18,26 +35,9 @@
             "Object": "15FF5E:Fallout4.esm"
           },
           {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "isSecondaryTwin"
-          },
-          {
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "synthsplosionOut",
             "Object": "165597:Fallout4.esm"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "shieldSpell2",
-            "Object": "000806:DeadlyCoursers.esp"
-          },
-          {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "isRandomTeleporter"
-          },
-          {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "isTwins"
           }
         ]
       }

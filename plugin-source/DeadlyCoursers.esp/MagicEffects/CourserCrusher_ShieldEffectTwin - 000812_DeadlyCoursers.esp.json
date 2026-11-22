@@ -8,14 +8,9 @@
         "Name": "CourserCrusherShieldEffectScript",
         "Properties": [
           {
-            "MutagenObjectType": "ScriptIntProperty",
-            "Name": "timerTime",
-            "Data": 999999
-          },
-          {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "thisSpell",
-            "Object": "00081C:DeadlyCoursers.esp"
+            "Name": "Baton",
+            "Object": "08C14D:Fallout4.esm"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -24,8 +19,13 @@
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "Baton",
-            "Object": "08C14D:Fallout4.esm"
+            "Name": "thisSpell",
+            "Object": "00081C:DeadlyCoursers.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptIntProperty",
+            "Name": "timerTime",
+            "Data": 999999
           }
         ]
       }

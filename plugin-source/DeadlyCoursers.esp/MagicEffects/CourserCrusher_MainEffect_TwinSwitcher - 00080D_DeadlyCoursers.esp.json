@@ -9,8 +9,23 @@
         "Properties": [
           {
             "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "XMarker",
+            "Object": "00081B:DeadlyCoursers.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptBoolProperty",
+            "Name": "isTwins",
+            "Data": true
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
             "Name": "shieldSpell",
             "Object": "000806:DeadlyCoursers.esp"
+          },
+          {
+            "MutagenObjectType": "ScriptObjectProperty",
+            "Name": "shieldSpell2",
+            "Object": "00081C:DeadlyCoursers.esp"
           },
           {
             "MutagenObjectType": "ScriptObjectProperty",
@@ -26,21 +41,6 @@
             "MutagenObjectType": "ScriptObjectProperty",
             "Name": "twinSwitcher",
             "Object": "000816:DeadlyCoursers.esp"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "XMarker",
-            "Object": "00081B:DeadlyCoursers.esp"
-          },
-          {
-            "MutagenObjectType": "ScriptObjectProperty",
-            "Name": "shieldSpell2",
-            "Object": "00081C:DeadlyCoursers.esp"
-          },
-          {
-            "MutagenObjectType": "ScriptBoolProperty",
-            "Name": "isTwins",
-            "Data": true
           }
         ]
       }
